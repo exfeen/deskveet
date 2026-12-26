@@ -144,11 +144,12 @@ temporary folders, never your own, on every system Deskveet supports.
 
 ## Private by default
 
-Deskveet has no telemetry and no accounts. Its only connection is to GitHub, once a day, to check for a new
-version and download it. Turn automatic updates off in Settings and it makes no connection at all. The window's
-content security policy blocks every connection. Cleanup tools you choose to run, such as `brew` or `npm`, are
-separate programs and behave as they always do. The full [privacy policy](PRIVACY.md) lists the few files
-Deskveet keeps on your computer.
+Deskveet has no telemetry and no accounts. Its only connection is to GitHub, to check for a new version and
+download it: soon after it starts, then once a day (within the hour after a failed check, for example while
+offline), and when you click Check now in Settings. Turn automatic updates off in Settings and it makes no
+connection unless you click Check now. The window's content security policy blocks every connection. Cleanup tools
+you choose to run, such as `brew` or `npm`, are separate programs and behave as they always do. The full [privacy
+policy](PRIVACY.md) lists the few files Deskveet keeps on your computer.
 
 ## Install
 
